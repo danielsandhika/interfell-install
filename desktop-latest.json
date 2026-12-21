@@ -1,7 +1,7 @@
 {
-  "version": "3.0.0",
-  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.0.0/Interfell-3.0.0-arm64-mac.zip",
-  "sha256": "c587443f38f2fe23431fa853df702d8473245be4f02038a2f4a35f18366252bf",
-  "notes": "- fix(ui): Black Pink di revamp 3.0 (permukaan sidebar, bubble user, kotak langkah)\n- feat(ui): sisa teks UI berbahasa Indonesia diinggriskan\n- test: akar pane chat memuat kelas kolom-kanan\n- feat(ui): Plan dan You should know di kolom kanan, chat geser ke kiri\n- feat(ui): halaman penuh 3.0 (judul dan isi satu wadah, kartu dan popup mengambang)\n- feat(ui): chat di kolom 760px tengah, kotak ketik dan kartu mengambang\n- feat(ui): tab dicabut, sesi terbuka di grup Open\n- feat(ui): bingkai 3.0 (kanvas bersudut, bar atas kapsul, tombol New session, baki menu)\n- feat(ui): token revamp 3.0, paket bayangan, tema Light baru\n- prototype: redesign Interfell 3.0 (prototipe, potret, handoff, alat ukur)\n- fix: user tim bisa membaca profilnya di proyek Supabase baru\n- fix: pasang-desktop-lokal jalan di pemasangan pertama dan tanpa node\n- ci: PR ke main cuma dari dev\n- feat: buang isi khusus SJA Group dari Interfell\n- feat: login tim Interfell ke proyek Supabase Kurama\n- test: data uji Realtime pakai kanal interfell-cubai\n- feat: kanal update, kunci, dan pesan Cubai milik Interfell sendiri\n- feat: Interfell jadi app baru dengan identitas teknis sendiri\n- docs: hapus docs tim lama sesuai hasil eval ablasi\n- docs: aturan pindah ke test, docs basi dihapus, AGENTS.md ringkas",
-  "sig": "RtVftwhZdYS8uBYbt2KXDCwONqisGziGkN6YnYYZfuMO9zCXAhtyN28coth+hKG9/iGhh+RZ67xpfP7KsRp4AA=="
+  "version": "3.0.1",
+  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.0.1/Interfell-3.0.1-arm64-mac.zip",
+  "sha256": "f10a59448957dd95f9259599ddbe201bcc53240d6b87070eb6ac5293f6041bdd",
+  "notes": "- fix(ui): kartu antrean pesan pindah ke kolom kanan dan bisa dipencet lagi\n- refactor: tabel kemampuan provider menggantikan cabang provider === '...'\n- fix(ui): bar atas membentang di atas chat dan panel kanan\n- feat(ui): kolom kanan chat bisa diciutkan, tinggi Plan bisa diseret, notif ikut ke kanan\n- chore: graphify-out diabaikan git (peta pengetahuan dibangun lokal)\n- feat(ui): panel kanan dan kotak ketik ikut gaya 3.0\n- feat(ui): bar atas dan kartu profil seperti prototipe 3.0",
+  "sig": "9CFCQ8Due36dQmMVOz6+aERaiUpI9k3xaSchX5DF0wDLU1taPtRb1Ex6kHpB9FQyGxLt7bw5H0i4UHaf3ROBCg=="
 }

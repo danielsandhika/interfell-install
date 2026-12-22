@@ -1,7 +1,7 @@
 {
-  "version": "3.0.6",
-  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.0.6/Interfell-3.0.6-arm64-mac.zip",
-  "sha256": "785d92d6a6b52bda6400d8539fba6f27fd443328c72ba018573427fffc3b10f9",
-  "notes": "- chat: pil status waktu kolom kanan di-Minimize nggak lagi menimpa chat\n- chat: baris kerja balik ke atas chatbox, status perintah tetap di kolom kanan",
-  "sig": "q+qUbxW5imBD9MtEiKKsaVRhdtj+R3F+uzWgpehvOpYw+q4B5hg6g4gW0+YafDuHKVT+43BTlrG/u113dkkkAQ=="
+  "version": "3.0.7",
+  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.0.7/Interfell-3.0.7-arm64-mac.zip",
+  "sha256": "1f44a5a069c81a8e421f54cfd6e8297fe17e9761432eec5b9f7542b49de34129",
+  "notes": "- chat: di atas chatbox cuma kata kerja dan detik, nama perintah selalu di kanan\n- chat: detik di baris kerja selalu di samping, bukan turun ke bawah\n- chat: pil status waktu kolom kanan di-Minimize nggak lagi menimpa chat",
+  "sig": "WU/9lKrfoYXqOjJ3OEzGB6PhhR44tDqDFefeP5r8JL1uLp1ACfenHrpL1TDkv2NLr00otWl195PtGxUE6tVFCw=="
 }

@@ -1,7 +1,7 @@
 {
-  "version": "3.0.1",
-  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.0.1/Interfell-3.0.1-arm64-mac.zip",
-  "sha256": "f10a59448957dd95f9259599ddbe201bcc53240d6b87070eb6ac5293f6041bdd",
-  "notes": "- fix(ui): kartu antrean pesan pindah ke kolom kanan dan bisa dipencet lagi\n- refactor: tabel kemampuan provider menggantikan cabang provider === '...'\n- fix(ui): bar atas membentang di atas chat dan panel kanan\n- feat(ui): kolom kanan chat bisa diciutkan, tinggi Plan bisa diseret, notif ikut ke kanan\n- chore: graphify-out diabaikan git (peta pengetahuan dibangun lokal)\n- feat(ui): panel kanan dan kotak ketik ikut gaya 3.0\n- feat(ui): bar atas dan kartu profil seperti prototipe 3.0",
-  "sig": "9CFCQ8Due36dQmMVOz6+aERaiUpI9k3xaSchX5DF0wDLU1taPtRb1Ex6kHpB9FQyGxLt7bw5H0i4UHaf3ROBCg=="
+  "version": "3.0.2",
+  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.0.2/Interfell-3.0.2-arm64-mac.zip",
+  "sha256": "d1730c776b3a9f2b7ca7153657dcf1950729eb253809b4cbd193458495b362be",
+  "notes": "- fix(ui): ciut/buka sidebar meluncur halus, ikon Interfell di rail, penunjuk tooltip rail; periksa-app terima jalur relatif",
+  "sig": "Epl4yusfi3yImV+yuGZkkcQCHhz6rIVjxDaJCOdQ/9rRsYv5JXRgaM3urmofjx9+wt67wXGwiKbOylsV6mcpBQ=="
 }

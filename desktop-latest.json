@@ -1,7 +1,7 @@
 {
-  "version": "3.0.7",
-  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.0.7/Interfell-3.0.7-arm64-mac.zip",
-  "sha256": "1f44a5a069c81a8e421f54cfd6e8297fe17e9761432eec5b9f7542b49de34129",
-  "notes": "- chat: di atas chatbox cuma kata kerja dan detik, nama perintah selalu di kanan\n- chat: detik di baris kerja selalu di samping, bukan turun ke bawah\n- chat: pil status waktu kolom kanan di-Minimize nggak lagi menimpa chat",
-  "sig": "WU/9lKrfoYXqOjJ3OEzGB6PhhR44tDqDFefeP5r8JL1uLp1ACfenHrpL1TDkv2NLr00otWl195PtGxUE6tVFCw=="
+  "version": "3.0.9",
+  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.0.9/Interfell-3.0.9-arm64-mac.zip",
+  "sha256": "68ff184e9198b30771a6a858c3db7808849d6be22a9ae77e0e5b7145c3fbfba9",
+  "notes": "- Backup tanpa login nggak lagi membawa kunci chat Cubai\n- Grup Open dicabut: satu sesi satu baris di All sessions, yang terakhir aktif di atas\n- Aturan keamanan nggak lagi menghapus hooks dan theme di settings Claude",
+  "sig": "VJaROx3IXu+6HVKFz/Sd+0WHZT+FlEXBA/0mXtjVt1ALAU7KirPmtmKARggnnV1nWUuz1G1Ekk2JjuJHfhxMBw=="
 }

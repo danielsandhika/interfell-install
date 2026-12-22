@@ -1,7 +1,7 @@
 {
-  "version": "3.0.2",
-  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.0.2/Interfell-3.0.2-arm64-mac.zip",
-  "sha256": "d1730c776b3a9f2b7ca7153657dcf1950729eb253809b4cbd193458495b362be",
-  "notes": "- fix(ui): ciut/buka sidebar meluncur halus, ikon Interfell di rail, penunjuk tooltip rail; periksa-app terima jalur relatif",
-  "sig": "Epl4yusfi3yImV+yuGZkkcQCHhz6rIVjxDaJCOdQ/9rRsYv5JXRgaM3urmofjx9+wt67wXGwiKbOylsV6mcpBQ=="
+  "version": "3.0.3",
+  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.0.3/Interfell-3.0.3-arm64-mac.zip",
+  "sha256": "11dfdfba96442f2d60297c4ceb51a634518bac7aa51caf87b07f3c2898049b8d",
+  "notes": "- sidebar: pil profil mengambang tanpa garis pembatas, seperti prototipe\n- chat: popover ganti model/provider gaya revamp 3.0\n- prototipe: popup ganti model/provider gaya revamp 3.0\n- sdk: naikkan Claude Agent SDK 0.3.331 -> 0.3.354 (Opus 5.6, Sonnet 5.6)\n- updater: buang salinan setengah jadi sebelum balikkan cadangan",
+  "sig": "T5hjP8zdHC3AqP8DYEGZ/pB4Gmt79vjDvduJu4ByiHDgXfwdh5w0TMisBAXqitE0VT3jKLgIylaIILAh3CYlCQ=="
 }

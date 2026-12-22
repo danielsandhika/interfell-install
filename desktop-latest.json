@@ -1,7 +1,7 @@
 {
-  "version": "3.0.4",
-  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.0.4/Interfell-3.0.4-arm64-mac.zip",
-  "sha256": "bdc4f29e12c1b92bcc7a0636898c2b5010920caf2ee4e4003fbb45ffb298c7dc",
-  "notes": "- status menunggu: perintah latar kelihatan, dan bug tinggi Plan\n- windows: skrip build memakai versi Electron yang sama dengan mac dan berhenti kalau npm gagal\n- sidebar: pil profil mengambang tanpa garis pembatas, seperti prototipe",
-  "sig": "MyDNpB2UQQAxQgiiPiQDxDsRyK2AHhhaPNVz6kssIuqguYnm9PU9boOheYlBjD/U0bMfzGhxCx47crgugNRfCA=="
+  "version": "3.0.5",
+  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.0.5/Interfell-3.0.5-arm64-mac.zip",
+  "sha256": "1532608c7e67854eb8eacbcab18e54fb2affad8f865d33b54410c420ee72c573",
+  "notes": "- tombol update, notifikasi, Touch ID, dan Share di app Mac hidup lagi",
+  "sig": "50+jUzSiX02MXC7rnvw6wlmvklrMg1rK4jsZUir7p3BTuBl/KW9/XFz+XbVdu4wvgHda63iAF7ZEwBdb7VPvCQ=="
 }

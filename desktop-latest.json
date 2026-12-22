@@ -1,7 +1,7 @@
 {
-  "version": "3.0.3",
-  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.0.3/Interfell-3.0.3-arm64-mac.zip",
-  "sha256": "11dfdfba96442f2d60297c4ceb51a634518bac7aa51caf87b07f3c2898049b8d",
-  "notes": "- sidebar: pil profil mengambang tanpa garis pembatas, seperti prototipe\n- chat: popover ganti model/provider gaya revamp 3.0\n- prototipe: popup ganti model/provider gaya revamp 3.0\n- sdk: naikkan Claude Agent SDK 0.3.331 -> 0.3.354 (Opus 5.6, Sonnet 5.6)\n- updater: buang salinan setengah jadi sebelum balikkan cadangan",
-  "sig": "T5hjP8zdHC3AqP8DYEGZ/pB4Gmt79vjDvduJu4ByiHDgXfwdh5w0TMisBAXqitE0VT3jKLgIylaIILAh3CYlCQ=="
+  "version": "3.0.4",
+  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.0.4/Interfell-3.0.4-arm64-mac.zip",
+  "sha256": "bdc4f29e12c1b92bcc7a0636898c2b5010920caf2ee4e4003fbb45ffb298c7dc",
+  "notes": "- status menunggu: perintah latar kelihatan, dan bug tinggi Plan\n- windows: skrip build memakai versi Electron yang sama dengan mac dan berhenti kalau npm gagal\n- sidebar: pil profil mengambang tanpa garis pembatas, seperti prototipe",
+  "sig": "MyDNpB2UQQAxQgiiPiQDxDsRyK2AHhhaPNVz6kssIuqguYnm9PU9boOheYlBjD/U0bMfzGhxCx47crgugNRfCA=="
 }

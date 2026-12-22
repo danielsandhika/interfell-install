@@ -1,7 +1,7 @@
 {
-  "version": "3.0.5",
-  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.0.5/Interfell-3.0.5-arm64-mac.zip",
-  "sha256": "1532608c7e67854eb8eacbcab18e54fb2affad8f865d33b54410c420ee72c573",
-  "notes": "- tombol update, notifikasi, Touch ID, dan Share di app Mac hidup lagi",
-  "sig": "50+jUzSiX02MXC7rnvw6wlmvklrMg1rK4jsZUir7p3BTuBl/KW9/XFz+XbVdu4wvgHda63iAF7ZEwBdb7VPvCQ=="
+  "version": "3.0.6",
+  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.0.6/Interfell-3.0.6-arm64-mac.zip",
+  "sha256": "785d92d6a6b52bda6400d8539fba6f27fd443328c72ba018573427fffc3b10f9",
+  "notes": "- chat: pil status waktu kolom kanan di-Minimize nggak lagi menimpa chat\n- chat: baris kerja balik ke atas chatbox, status perintah tetap di kolom kanan",
+  "sig": "q+qUbxW5imBD9MtEiKKsaVRhdtj+R3F+uzWgpehvOpYw+q4B5hg6g4gW0+YafDuHKVT+43BTlrG/u113dkkkAQ=="
 }

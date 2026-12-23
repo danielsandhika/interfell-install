@@ -1,7 +1,7 @@
 {
-  "version": "3.0.11",
-  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.0.11/Interfell-3.0.11-arm64-mac.zip",
-  "sha256": "2e8175f6a77db3384af5f26624bd581a6cadb9711c2d26b61408a7d396e0ce52",
-  "notes": "- Left pane rapi: logo segaris search, tombol buka di garis, Tools satu ikon, tanpa kedipan; Heads up selebar kotak ketik\n- Prototipe dan handoff: Welcome, setup pertama, What's New, installer Windows\n- Tes penyapu sesi nggak lagi bergantung pada milidetik\n- Perubahan kode dari terminal tampil hijau dan merah di chat, perintahnya berwarna",
-  "sig": "toSPGBUV+nE10BzPzAa/62jDKUsNatmCbXautE5O5kqqcouhR4AD7myYaQBOlUJhDhdUiDg+izJlWhH7SvJLDA=="
+  "version": "3.0.12",
+  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.0.12/Interfell-3.0.12-arm64-mac.zip",
+  "sha256": "ba1911975f2b0dbf7d305525025c908720fad82f0fc0e967437171c4353bd81e",
+  "notes": "- Pil rekaman melayang selama merekam meeting, di atas app lain dan layar penuh",
+  "sig": "8L08Nxxl6lK9BfU+4k4MevZXHLJiQ1Xubu7UqKA9pRtQN0E4uaAbikWJcQS0fCUnC/60C2eVK1l/AqbVZCOMDA=="
 }

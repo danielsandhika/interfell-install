@@ -1,7 +1,7 @@
 {
-  "version": "3.1.0",
-  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.1.0/Interfell-3.1.0-arm64-mac.zip",
-  "sha256": "809d296202e1e6281fb907daf87abdb0c974a89f5778859a628cf9cb326241c1",
-  "notes": "- Setup: beda antar AI dibaca dari tabel; aturan baca Library benar di Windows\n- Setup pertama: mata Cubai, kalimat restore sesuai isi backup, Connect an AI di layar awal, kolom password\n- Perkenalan tahap 2 dan 3: Welcome, Sign in, setup pertama, pasang AI, catatan dan backup, kartu Get set up\n- perkenalan tahap 1: What's New sekali sesudah update, Quick tour, dan baris di About\n- Artifacts nggak memuat selamanya, node Workflows nggak tertutup panel, dan sepuluh perbaikan tampilan\n- Kemampuan agentAsli di tabel provider, tes disamakan dengan teks sekarang\n- Settings dan sisa tombol lama memakai gaya baru, rapikan jendela sempit\n- Agent di layar awal, Projects, Scheduled, Workflows, dan rutinitas; reaksi drag and drop di semua kotak berkas\n- feat(library): halaman Library dan Agents, agent di chat baru dan lewat @, menu baru\n- Semua halaman, popover bar atas, dan panel Cubai segaya dengan Library dan Agents; simpanan Library, pemeriksa skill, dan agent di semua provider (server)",
-  "sig": "d/IKNaROvudtouTwpGAxEq57+64pR7WT7oLIv8v+GaSkzJId43thwf/ucrjrdJjW19o9Y8rkJdjZiPZpq4CFBg=="
+  "version": "3.1.1",
+  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.1.1/Interfell-3.1.1-arm64-mac.zip",
+  "sha256": "7e972733b2aef2ccd0f29fa2fc55ec161caa7f3e639f5827cb93484574a54b09",
+  "notes": "- Skrip terbit: jendela installer Windows ikut diunggah\n- Setup: beda antar AI dibaca dari tabel; aturan baca Library benar di Windows\n- Setup pertama: mata Cubai, kalimat restore sesuai isi backup, Connect an AI di layar awal, kolom password\n- Perkenalan tahap 2 dan 3: Welcome, Sign in, setup pertama, pasang AI, catatan dan backup, kartu Get set up\n- perkenalan tahap 1: What's New sekali sesudah update, Quick tour, dan baris di About",
+  "sig": "JzYx5wnVmjshj0ByohfR2hUPTVkj6PCXwcMMHZEId+07xjD5GjV3xlBxHRiD73KvTowxSDXA693lpuWBlU7cAg=="
 }

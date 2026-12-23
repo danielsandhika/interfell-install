@@ -1,7 +1,7 @@
 {
-  "version": "3.0.9",
-  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.0.9/Interfell-3.0.9-arm64-mac.zip",
-  "sha256": "68ff184e9198b30771a6a858c3db7808849d6be22a9ae77e0e5b7145c3fbfba9",
-  "notes": "- Backup tanpa login nggak lagi membawa kunci chat Cubai\n- Grup Open dicabut: satu sesi satu baris di All sessions, yang terakhir aktif di atas\n- Aturan keamanan nggak lagi menghapus hooks dan theme di settings Claude",
-  "sig": "VJaROx3IXu+6HVKFz/Sd+0WHZT+FlEXBA/0mXtjVt1ALAU7KirPmtmKARggnnV1nWUuz1G1Ekk2JjuJHfhxMBw=="
+  "version": "3.0.10",
+  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.0.10/Interfell-3.0.10-arm64-mac.zip",
+  "sha256": "ddc55c06879bf670bb78978b2ad745eb6bbc1416eda144dad1963c7585fc7c3e",
+  "notes": "- Perubahan kode dari terminal tampil hijau dan merah di chat, perintahnya berwarna\n- Layar awal rapi di jendela sempit, kabar backup nggak menutup kartu Restore\n- Teks yang menyebut Mac, Finder, dan Trash lewat satu penerjemah untuk Windows\n- Isi chat ikut backup dan restore, pilih folder, dan dialog Restoring yang jelas\n- Tombol ke bawah ikut kolom chat, tombol panel kanan tetap di bar atas",
+  "sig": "2Hcfmujw+Fce168G1EkBWmvGNQnJOAF0aYGMKfmDiaXdSSsOYM3JQC21LvQbFU5r+BARCHDgUEt5FmkbXP+dAw=="
 }

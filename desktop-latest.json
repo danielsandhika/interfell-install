@@ -1,7 +1,7 @@
 {
-  "version": "3.0.10",
-  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.0.10/Interfell-3.0.10-arm64-mac.zip",
-  "sha256": "ddc55c06879bf670bb78978b2ad745eb6bbc1416eda144dad1963c7585fc7c3e",
-  "notes": "- Perubahan kode dari terminal tampil hijau dan merah di chat, perintahnya berwarna\n- Layar awal rapi di jendela sempit, kabar backup nggak menutup kartu Restore\n- Teks yang menyebut Mac, Finder, dan Trash lewat satu penerjemah untuk Windows\n- Isi chat ikut backup dan restore, pilih folder, dan dialog Restoring yang jelas\n- Tombol ke bawah ikut kolom chat, tombol panel kanan tetap di bar atas",
-  "sig": "2Hcfmujw+Fce168G1EkBWmvGNQnJOAF0aYGMKfmDiaXdSSsOYM3JQC21LvQbFU5r+BARCHDgUEt5FmkbXP+dAw=="
+  "version": "3.0.11",
+  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.0.11/Interfell-3.0.11-arm64-mac.zip",
+  "sha256": "2e8175f6a77db3384af5f26624bd581a6cadb9711c2d26b61408a7d396e0ce52",
+  "notes": "- Left pane rapi: logo segaris search, tombol buka di garis, Tools satu ikon, tanpa kedipan; Heads up selebar kotak ketik\n- Prototipe dan handoff: Welcome, setup pertama, What's New, installer Windows\n- Tes penyapu sesi nggak lagi bergantung pada milidetik\n- Perubahan kode dari terminal tampil hijau dan merah di chat, perintahnya berwarna",
+  "sig": "toSPGBUV+nE10BzPzAa/62jDKUsNatmCbXautE5O5kqqcouhR4AD7myYaQBOlUJhDhdUiDg+izJlWhH7SvJLDA=="
 }

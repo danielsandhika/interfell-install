@@ -1,7 +1,7 @@
 {
-  "version": "3.1.1",
-  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.1.1/Interfell-3.1.1-arm64-mac.zip",
-  "sha256": "7e972733b2aef2ccd0f29fa2fc55ec161caa7f3e639f5827cb93484574a54b09",
-  "notes": "- Skrip terbit: jendela installer Windows ikut diunggah\n- Setup: beda antar AI dibaca dari tabel; aturan baca Library benar di Windows\n- Setup pertama: mata Cubai, kalimat restore sesuai isi backup, Connect an AI di layar awal, kolom password\n- Perkenalan tahap 2 dan 3: Welcome, Sign in, setup pertama, pasang AI, catatan dan backup, kartu Get set up\n- perkenalan tahap 1: What's New sekali sesudah update, Quick tour, dan baris di About",
-  "sig": "JzYx5wnVmjshj0ByohfR2hUPTVkj6PCXwcMMHZEId+07xjD5GjV3xlBxHRiD73KvTowxSDXA693lpuWBlU7cAg=="
+  "version": "3.2.1",
+  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.2.1/Interfell-3.2.1-arm64-mac.zip",
+  "sha256": "26d56700021ae41cb7ac718b6a8110d341bea08d37f895899707a31a23a4d1e7",
+  "notes": "- Design: buka halaman buatan AI, lalu ubah sendiri teks, warna, dan gambarnya\n- Share: bagikan skill, file, agent, atau satu collection ke tim dari Library\n- Skills sekarang ada di Library: bisa dikelompokkan dan dipilih AI mana yang boleh memakainya\n- Diagram buatan AI tampil langsung sebagai gambar di chat\n- Batang scroll chat ada tepat di sebelah chat, bukan di ujung jendela\n- Panel kanan bisa digulir, dan Plan nggak lagi menutupi Heads up\n- Windows: simpanan dicoba lagi kalau berkasnya sedang dipakai program lain, jadi nggak hilang\n- Windows: Open in Obsidian, buka folder di Workflows, dan MarkItDown jalan di komputer yang masih baru",
+  "sig": "HVe616mK3SR249H8BxkjQcCvSO6RctBZ7QBQAUJFCQiyPsLFBQUcuCgJgoSC7DbAtbcb4hTMW9/tNZZOykLsCg=="
 }

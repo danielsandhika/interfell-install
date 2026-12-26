@@ -1,7 +1,7 @@
 {
-  "notes": "- Design: buka halaman buatan AI, lalu ubah sendiri teks, warna, dan gambarnya\n- Share: bagikan skill, file, agent, atau satu collection ke tim dari Library\n- Skills sekarang ada di Library: bisa dikelompokkan dan dipilih AI mana yang boleh memakainya\n- Diagram buatan AI tampil langsung sebagai gambar di chat\n- Batang scroll chat ada tepat di sebelah chat, bukan di ujung jendela\n- Panel kanan bisa digulir, dan Plan nggak lagi menutupi Heads up\n- Windows: simpanan dicoba lagi kalau berkasnya sedang dipakai program lain, jadi nggak hilang\n- Windows: Open in Obsidian, buka folder di Workflows, dan MarkItDown jalan di komputer yang masih baru",
-  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.2.1/Interfell-3.2.1-win-x64-setup.exe",
-  "version": "3.2.1",
-  "sha256": "ebac05cacd21c6ddb2d2392d0a58ba292023969f3b1930697efdbe9fda41423d",
-  "sig": "btSrvp8fFUSNqIS8S3fO/A1QUAXfTfarn10fvsPH6+FIlaohnBCiWRlNc7m1whzR58TOzTfo3PPaw+gz7EeFAg=="
+  "notes": "- Design ada di menu utama, dan bisa membuka halaman di drive lain\n- Vault pindah ke Tools\n- Interfell lebih ringan di Windows waktu sesi jalan\n- Flow bisa kurang dari lima langkah, dan kartunya hilang sesudah selesai\n- \"Waiting for\" muncul juga waktu menunggu agent atau commit\n- Chat selalu terbuka di pesan terakhir waktu pindah sesi\n- Jendela login GitHub nggak muncul sendiri lagi\n- What's New nggak tertutup karena klik nyasar\n- Windows: pilih folder memakai jendela Explorer biasa\n- Agent pemeriksa tampil lagi di Flow\n- Skill tim yang diblokir tetap diblokir walau berkasnya sedang terkunci\n- Gagal memuat daftar atau membuka dialog berkas sekarang ada pesannya",
+  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.2.2/Interfell-3.2.2-win-x64-setup.exe",
+  "version": "3.2.2",
+  "sha256": "87486912344930a522099d81a89926bcdaf467c31153c8190694b207033f6501",
+  "sig": "BteBzUgDHWJWwAgl6sO+Mje0DDqT7eiPqCsvkhrogqwU85IaU2TTbcgwc35OaSFM62/hRLmPP+Ve7rzpuQqXDQ=="
 }

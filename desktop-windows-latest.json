@@ -1,7 +1,7 @@
 {
-  "notes": "- Design ada di menu utama, dan bisa membuka halaman di drive lain\n- Vault pindah ke Tools\n- Interfell lebih ringan di Windows waktu sesi jalan\n- Flow bisa kurang dari lima langkah, dan kartunya hilang sesudah selesai\n- \"Waiting for\" muncul juga waktu menunggu agent atau commit\n- Chat selalu terbuka di pesan terakhir waktu pindah sesi\n- Jendela login GitHub nggak muncul sendiri lagi\n- What's New nggak tertutup karena klik nyasar\n- Windows: pilih folder memakai jendela Explorer biasa\n- Agent pemeriksa tampil lagi di Flow\n- Skill tim yang diblokir tetap diblokir walau berkasnya sedang terkunci\n- Gagal memuat daftar atau membuka dialog berkas sekarang ada pesannya",
-  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.2.2/Interfell-3.2.2-win-x64-setup.exe",
-  "version": "3.2.2",
-  "sha256": "87486912344930a522099d81a89926bcdaf467c31153c8190694b207033f6501",
-  "sig": "BteBzUgDHWJWwAgl6sO+Mje0DDqT7eiPqCsvkhrogqwU85IaU2TTbcgwc35OaSFM62/hRLmPP+Ve7rzpuQqXDQ=="
+  "notes": "- New session menyapa namamu, dan folder terakhir bisa dipilih sekali klik\n- Design dimulai dari satu berkas atau dari sesi lama, nggak lagi memuat semua halaman\n- Interfell lebih cepat terbuka di Windows sesudah update, dan ada jendela kecil selagi menyala\n- Artifacts nggak lagi macet karena link web\n- Pembaruan Plan nggak lagi muncul di tengah chat\n- Keamanan: halaman web lain dan jawaban AI nggak bisa membuat Interfell menghubungi server asing\n- Suara notifikasi nggak lagi memakai prosesor sesudah bunyinya selesai\n- Cubai bisa berjalan membawa pesan lagi\n- Windows: kartu RAM dan panel Cubai nggak lagi menyebut Mac",
+  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.2.3/Interfell-3.2.3-win-x64-setup.exe",
+  "version": "3.2.3",
+  "sha256": "1f1288771c38eba21e618b6746cdcab683a2d0f0859d9ecc618c13afd2b6ca0c",
+  "sig": "Hq+cLuqjk566LKrraQ+JIBWq3+fc9mBjKizvKuJajiGN8ana908V3XC0OkxwZ+kqTTA9GESa7SCKlC6b5gKjDg=="
 }

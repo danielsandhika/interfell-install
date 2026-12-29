@@ -1,7 +1,7 @@
 {
-  "version": "3.2.5",
-  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.2.5/Interfell-3.2.5-arm64-mac.zip",
-  "sha256": "bf4fb78909a8349f8b442e054d799999f7a4c6f56a3d70c8fa49c6f43ec7314e",
-  "notes": "- Mode Code: chat di kiri, perubahan, berkas, terminal, dan preview di kanan, lalu buka pull request dari situ\n- Bagikan chat ke anggota tim atau tamu lewat link, dan hentikan kapan saja\n- Pilih siapa yang bisa memakai tiap collection atau folder di Library; yang lain nggak melihatnya\n- Tambah dan import langsung dari dalam collection atau folder\n- Limit habis tampil di kotak chat, dan chatnya bisa lanjut sendiri waktu kuotanya kembali\n- Tandai area halaman di Design dan tulis catatannya; daftar halamannya sekarang bergambar\n- Kutip bagian jawaban AI dan beri catatan sebelum dikirim\n- Heads up lebih ringkas dan masuk ke pesanmu dulu, jadi nggak langsung terkirim\n- Plan yang dilipat nggak lagi ketutup Heads up\n- Nama app dan tombol di bilah kiri nggak lagi bertumpuk waktu bilahnya sempit",
-  "sig": "dtzxIYVXggasgRL+hV6jy8YmClWPgxf1H8rib4uKx9y4/t4GphH5P1c4mQcEMNnxJfgw/3DM8Ix7OWH4kUOwDw=="
+  "version": "3.2.6",
+  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.2.6/Interfell-3.2.6-arm64-mac.zip",
+  "sha256": "8dc2d9541c1e2b6a5d2fee6ad732c1aa656e1b6f1aa08441dbd606a0cfb097f3",
+  "notes": "- Copy kode atau teks dari chat nggak lagi membawa Enter di ujungnya, jadi perintah yang ditempel di terminal nggak langsung jalan sendiri\n- Bilah kiri nggak lagi kosong sebentar waktu dibuka\n- Di Mac, nama Interfell di kiri atas nggak lagi mepet ke tombol jendela",
+  "sig": "Jn6yQzEp3ojjiUpGpCMHd6M1NLSXZgqwoeRzT2yXKxAJovlwkbc/rCdfToy5KI+eI0TcR+7fmkJ4DkRe0oZ2Cg=="
 }

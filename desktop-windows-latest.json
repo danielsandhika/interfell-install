@@ -1,7 +1,7 @@
 {
-  "notes": "- Mode Code: chat di kiri, perubahan, berkas, terminal, dan preview di kanan, lalu buka pull request dari situ\n- Bagikan chat ke anggota tim atau tamu lewat link, dan hentikan kapan saja\n- Pilih siapa yang bisa memakai tiap collection atau folder di Library; yang lain nggak melihatnya\n- Tambah dan import langsung dari dalam collection atau folder\n- Limit habis tampil di kotak chat, dan chatnya bisa lanjut sendiri waktu kuotanya kembali\n- Tandai area halaman di Design dan tulis catatannya; daftar halamannya sekarang bergambar\n- Kutip bagian jawaban AI dan beri catatan sebelum dikirim\n- Heads up lebih ringkas dan masuk ke pesanmu dulu, jadi nggak langsung terkirim\n- Plan yang dilipat nggak lagi ketutup Heads up\n- Nama app dan tombol di bilah kiri nggak lagi bertumpuk waktu bilahnya sempit",
-  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.2.5/Interfell-3.2.5-win-x64-setup.exe",
-  "version": "3.2.5",
-  "sha256": "66dbbcd1517bba4c2d0859f7e341837288926c183ad77379746d367042878b2b",
-  "sig": "hB2+L9+w8J6G3VAwta2H69Zzo6ANS1Q7n0AcudpXOSl69RpCJQy/+m2uCnhhLDUYkDVOa/ZIAqnd5ICPsOFSBw=="
+  "notes": "- Copy kode atau teks dari chat nggak lagi membawa Enter di ujungnya, jadi perintah yang ditempel di terminal nggak langsung jalan sendiri\n- Bilah kiri nggak lagi kosong sebentar waktu dibuka\n- Di Mac, nama Interfell di kiri atas nggak lagi mepet ke tombol jendela",
+  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.2.6/Interfell-3.2.6-win-x64-setup.exe",
+  "version": "3.2.6",
+  "sha256": "eb08488fc3827585355215e90f10e766a7b4207750d814d92302ec8e8c9cb383",
+  "sig": "7u1d11t5uM8Ll1vxTNpXFz4fUEVg7wqzcBiQoiqfLLIOKRfVRq4u5gW1fsChWq3iw0NsUQoi2jbKby7ugelzBA=="
 }

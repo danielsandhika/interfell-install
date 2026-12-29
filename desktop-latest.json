@@ -1,7 +1,7 @@
 {
-  "version": "3.2.6",
-  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.2.6/Interfell-3.2.6-arm64-mac.zip",
-  "sha256": "8dc2d9541c1e2b6a5d2fee6ad732c1aa656e1b6f1aa08441dbd606a0cfb097f3",
-  "notes": "- Copy kode atau teks dari chat nggak lagi membawa Enter di ujungnya, jadi perintah yang ditempel di terminal nggak langsung jalan sendiri\n- Bilah kiri nggak lagi kosong sebentar waktu dibuka\n- Di Mac, nama Interfell di kiri atas nggak lagi mepet ke tombol jendela",
-  "sig": "Jn6yQzEp3ojjiUpGpCMHd6M1NLSXZgqwoeRzT2yXKxAJovlwkbc/rCdfToy5KI+eI0TcR+7fmkJ4DkRe0oZ2Cg=="
+  "version": "3.2.7",
+  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.2.7/Interfell-3.2.7-arm64-mac.zip",
+  "sha256": "f884813a5202dcc9a41957538cdc8454f6d9a16364aa5e9f2466ef6532cfcc80",
+  "notes": "- Group, Collection, dan Folder bisa dibagikan, dan isinya sampai sendiri dua arah\n- Can view atau Can edit per orang, dan isi di dalamnya bisa tetap privat\n- Skill dan skrip dari orang lain menunggu persetujuanmu\n- Kata sandi diperiksa sekali waktu file masuk, dan .env atau .pem nggak pernah terkirim\n- Collection dan Folder bisa dipindah, termasuk dengan ditarik\n- Kartu Profile baru dengan warna avatar, dan ikon sesi yang lebih jelas waktu panel kiri dilipat\n- Diagram di chat nggak lagi kosong\n- Perintah hapus dan format yang berbahaya di Windows ditolak\n- Sign out cuma keluar di komputer itu, bukan di semua komputermu",
+  "sig": "DbfMfPzHyB9bJbpLYFMCnbVPzO3DzgAj4QrndXouWBu/rgLR+fFC6wfnEbn5wUy1CnzhPiEX1ZixGQvjD66rBg=="
 }

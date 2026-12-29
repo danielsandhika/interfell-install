@@ -1,7 +1,7 @@
 {
-  "notes": "- New session punya latar langit dan gunung yang mengikuti jam di komputermu\n- Pilih AI, model, lalu effort dalam satu menu; agent bisa dicari dan dipilih beberapa sekaligus\n- Heads up: semua catatan dalam satu daftar, bisa dikirim sekaligus, dan bisa dibatalkan sebelum berangkat\n- Setelan Workflows terbuka langsung di node yang diklik, dan bar atasnya menyebut node yang menunggu jawabanmu atau gagal\n- Run berubah jadi Stop selama workflow jalan, jadi nggak sengaja jalan dua kali\n- Shared di Agents dan Library: kelihatan siapa yang membagikan dan apa isinya, yang baru tampil duluan\n- Wajah agent ikut terkirim waktu dibagikan ke tim\n- Tulisan di Workflows lebih kebaca di tema terang",
-  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.2.4/Interfell-3.2.4-win-x64-setup.exe",
-  "version": "3.2.4",
-  "sha256": "c951e4d237d56ddf84ecb68f5b2927ed29b178ae8ca496e17a0d4e77160ad075",
-  "sig": "2ruKx1+sEYQ0//BJw1h5WFw2MrsfqxPZwJa9UGUkBYoslwMP0/oX0d1iYGD7cSb5CTd3j12K72dJrNDxTAOsBw=="
+  "notes": "- Mode Code: chat di kiri, perubahan, berkas, terminal, dan preview di kanan, lalu buka pull request dari situ\n- Bagikan chat ke anggota tim atau tamu lewat link, dan hentikan kapan saja\n- Pilih siapa yang bisa memakai tiap collection atau folder di Library; yang lain nggak melihatnya\n- Tambah dan import langsung dari dalam collection atau folder\n- Limit habis tampil di kotak chat, dan chatnya bisa lanjut sendiri waktu kuotanya kembali\n- Tandai area halaman di Design dan tulis catatannya; daftar halamannya sekarang bergambar\n- Kutip bagian jawaban AI dan beri catatan sebelum dikirim\n- Heads up lebih ringkas dan masuk ke pesanmu dulu, jadi nggak langsung terkirim\n- Plan yang dilipat nggak lagi ketutup Heads up\n- Nama app dan tombol di bilah kiri nggak lagi bertumpuk waktu bilahnya sempit",
+  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.2.5/Interfell-3.2.5-win-x64-setup.exe",
+  "version": "3.2.5",
+  "sha256": "66dbbcd1517bba4c2d0859f7e341837288926c183ad77379746d367042878b2b",
+  "sig": "hB2+L9+w8J6G3VAwta2H69Zzo6ANS1Q7n0AcudpXOSl69RpCJQy/+m2uCnhhLDUYkDVOa/ZIAqnd5ICPsOFSBw=="
 }

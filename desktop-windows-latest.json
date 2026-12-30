@@ -1,7 +1,7 @@
 {
-  "notes": "- Group, Collection, dan Folder bisa dibagikan, dan isinya sampai sendiri dua arah\n- Can view atau Can edit per orang, dan isi di dalamnya bisa tetap privat\n- Skill dan skrip dari orang lain menunggu persetujuanmu\n- Kata sandi diperiksa sekali waktu file masuk, dan .env atau .pem nggak pernah terkirim\n- Collection dan Folder bisa dipindah, termasuk dengan ditarik\n- Kartu Profile baru dengan warna avatar, dan ikon sesi yang lebih jelas waktu panel kiri dilipat\n- Diagram di chat nggak lagi kosong\n- Perintah hapus dan format yang berbahaya di Windows ditolak\n- Sign out cuma keluar di komputer itu, bukan di semua komputermu",
-  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.2.7/Interfell-3.2.7-win-x64-setup.exe",
-  "version": "3.2.7",
-  "sha256": "fba381a8ad83236d3fc66e61efe67a5cb21c75975278ec3b9538465c54f5adc9",
-  "sig": "BcknnvE6J7rC4XoHuxczdRMmmfO9zM9LrUB08Md2fP5Dpf72HD3U0IMNVk+b0K18M6tOR7rvrPoIsDV3oxK5Cw=="
+  "notes": "- Library jadi folder asli di Interfell Library, dan perubahan dari File Explorer atau Finder ikut masuk\n- Waktu menghapus Group, Collection, atau Folder, filenya bisa ikut dihapus atau disimpan, dan tombolnya ditahan 2 detik\n- Yang dibagikan datang sebagai undangan Accept atau Decline\n- Isi dari orang lain tampil di Interfell tanpa memenuhi disk, dan bisa di-download ke mana saja\n- File bisa dibuka lewat Open in Preview atau Open with\n- Kartu file beda per jenis: tabel, dokumen, catatan, dan kode\n- Susunan file di Cloudflare sama dengan di Library\n- File yang nggak bisa diperiksa kata sandinya ditahan sampai kamu melihatnya",
+  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.2.8/Interfell-3.2.8-win-x64-setup.exe",
+  "version": "3.2.8",
+  "sha256": "5cc9b401a7c202c3d797ff0ac9f82d962a31b20bc169519d4cabbf2e3c828e9f",
+  "sig": "qDI/WAJP+OMh4V1HaUqMu1RKcpJwLU5VOZGgLC81Wdu6bnSI/+SdQTr0epFe5Bf5boew8hpRy0/gmDS06MWMBw=="
 }

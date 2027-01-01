@@ -1,7 +1,7 @@
 {
-  "notes": "- Library jadi folder asli di Interfell Library, dan perubahan dari File Explorer atau Finder ikut masuk\n- Waktu menghapus Group, Collection, atau Folder, filenya bisa ikut dihapus atau disimpan, dan tombolnya ditahan 2 detik\n- Yang dibagikan datang sebagai undangan Accept atau Decline\n- Isi dari orang lain tampil di Interfell tanpa memenuhi disk, dan bisa di-download ke mana saja\n- File bisa dibuka lewat Open in Preview atau Open with\n- Kartu file beda per jenis: tabel, dokumen, catatan, dan kode\n- Susunan file di Cloudflare sama dengan di Library\n- File yang nggak bisa diperiksa kata sandinya ditahan sampai kamu melihatnya",
-  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.2.8/Interfell-3.2.8-win-x64-setup.exe",
-  "version": "3.2.8",
-  "sha256": "5cc9b401a7c202c3d797ff0ac9f82d962a31b20bc169519d4cabbf2e3c828e9f",
-  "sig": "qDI/WAJP+OMh4V1HaUqMu1RKcpJwLU5VOZGgLC81Wdu6bnSI/+SdQTr0epFe5Bf5boew8hpRy0/gmDS06MWMBw=="
+  "notes": "- Design bisa dibuka di jendela sendiri, dan perubahannya jadi draf sampai kamu simpan\n- Tab Progress di mode Code: langkah kerja, plan, dan Heads Up di satu tempat\n- Preview bisa memakai ukuran HP atau tablet, dan pindah antar app di satu project\n- Sesi yang terputus bisa dilanjutkan, dan AI mengecek dulu yang sudah jadi\n- Warna kuota mengikuti laju pemakaian: oranye kalau lewat batas aman, merah kalau jauh lewat atau hampir habis\n- Interfell bertanya dulu sebelum ditutup\n- Kartu izin, pertanyaan, dan pesan singkat tampil lebih rapi\n- Lanjut otomatis sesudah limit bisa dimatikan",
+  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.3.0/Interfell-3.3.0-win-x64-setup.exe",
+  "version": "3.3.0",
+  "sha256": "c1af594fc21f5b8e947ceb564df00f0cfc32b314bbab4bb6941067d5724c0676",
+  "sig": "TkcMXlNw9kztOQvtk4yf1D04Jxkark/ujLJrzsvSCCFR/lWdbmXAbzmm+2asdgNqDcJzG3NuVDOZwi7RM096BQ=="
 }

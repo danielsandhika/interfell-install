@@ -1,7 +1,7 @@
 {
-  "notes": "- Design bisa dibuka di jendela sendiri, dan perubahannya jadi draf sampai kamu simpan\n- Tab Progress di mode Code: langkah kerja, plan, dan Heads Up di satu tempat\n- Preview bisa memakai ukuran HP atau tablet, dan pindah antar app di satu project\n- Sesi yang terputus bisa dilanjutkan, dan AI mengecek dulu yang sudah jadi\n- Warna kuota mengikuti laju pemakaian: oranye kalau lewat batas aman, merah kalau jauh lewat atau hampir habis\n- Interfell bertanya dulu sebelum ditutup\n- Kartu izin, pertanyaan, dan pesan singkat tampil lebih rapi\n- Lanjut otomatis sesudah limit bisa dimatikan",
-  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.3.0/Interfell-3.3.0-win-x64-setup.exe",
-  "version": "3.3.0",
-  "sha256": "c1af594fc21f5b8e947ceb564df00f0cfc32b314bbab4bb6941067d5724c0676",
-  "sig": "TkcMXlNw9kztOQvtk4yf1D04Jxkark/ujLJrzsvSCCFR/lWdbmXAbzmm+2asdgNqDcJzG3NuVDOZwi7RM096BQ=="
+  "notes": "- Di mode Code, app yang jalan dan berkas punya tab sendiri: Your app dan Preview\n- Menu branch menampilkan branch yang baru ada di GitHub, dan membukanya dengan sekali klik\n- Tepi sidebar bisa ditarik sampai tinggal ikon, lalu ditarik lagi untuk membukanya\n- Garis seret panel lebih pendek, mengikuti kursor, dan ada keterangannya",
+  "url": "https://github.com/danielsandhika/interfell-install/releases/download/v3.3.1/Interfell-3.3.1-win-x64-setup.exe",
+  "version": "3.3.1",
+  "sha256": "3bcfbdceea8f055c7833cfdddef86a0307a6868b17aac0dda1f22d793a7f654f",
+  "sig": "JqYMNWXwgsLURrAp7lwwHxdon7jYaepRM8GGqPqZCqeVGpo31sXAYwEWkUbAPlF13SOnYHttX3zIugT0AR/tCw=="
 }
